@@ -11,7 +11,8 @@
 - Health Connect per gestione dati biometrici + progressi allenamenti (grafici)
 - Gestione dati personali solo da pagina Profilo (collegamento Health Connect Si'/No e registrazione peso corporeo se non presente). Registrazione dati personali per: passi, calorie bruciate aggiornabili solo tramite Health Connect.
 - Gamification: temi e avatar sbloccabili tramite PumpCrediti: ottenibili ad ogni obiettivo completato.
-- Temi: chiaro, scuro, sistema (gratis), Crimson Red, Midnight Purple, Forest Green, Grey Shade, Yellow Sun (sbloccabili).
+- Temi gratuiti: chiaro, scuro, sistema (gratis).
+- Temi sbloccabili: Crimson Red (1 chiaro, 1 scuro), Midnight Purple (solo scuro), Forest Green (1 chiaro, 1 scuro), Grey Shade (solo chiaro), Yellow Sun (solo scuro), Basic White (solo chiaro) La scelta di un tema che funziona solo in light/dark mode invalida il cambio di tema chiaro/scuro/sistema.
 - Avatar: Uomo, Donna (Gratis), Red Orb, Moon, Tree, Car, Sun.
 - Scheda allenamento con esercizi che registra stato di Attiva, Disattiva nell'elenco schede. Possiede stato in corso, da eseguire e completata che si aggiorna quotidianamente, se attiva.
 - Per i grafici usiamo Vico o Canvas.
@@ -60,11 +61,11 @@ Si riportano sostanzialmente: allenamento fatto si' o no, filtri di selezione pe
     
     - Registrazione peso: 100 crediti, settimanale.
     - Collegamento dati biometrici: 500 crediti, one time.
-Salvataggio progressi e crediti in Room. Mostrare giorni di attivita' consecutivi, bottone per accesso a negozio.
+Salvataggio progressi e crediti in Room. Mostrare giorni di attivita' consecutivi, bottone per accesso a negozio. Da adattare poi eventuali traguardi al sistema di misura imperiale.
 - *Negozio*: articoli da comprare divisi per temi e avatar. Ogni tema costa 2000 crediti. Ogni avatar costa 500 crediti. In alto viene mostrato il saldo.
 
 - *Impostazioni*: Diviso per sezioni, riporta
-    - Generale: Account e informazioni personali, personalizzazione, rivedi tutorial. Da account e' possibile cancellare il profilo.
+    - Generale: Account e informazioni personali, personalizzazione, rivedi tutorial. Da account e' possibile cancellare il profilo. Non chiediamo il sesso per via dei regolamenti GDPR che regolano la collezione di dati personali al solo scopo di funzionamento dell'app.
     - Permessi: collegamento wearable tramite Health Connect, notifiche.
     - Privacy e Info: Policy, Termini di utilizzo, Licenze, Contatti, Versione, Logout.
 Nel profilo si mostrano nome, cognome, data di nascita, peso corporeo attuale, e-mail. Immagine profilo personalizzabile tramite foto o avatar.
@@ -73,6 +74,3 @@ In personalizzazione, si possono scegliere i temi, le unita' di misura da usare,
 ## 3. Diagrammi eventuali
 Vedi cartella diagrams/
 
-## Features da discutere in corso d'opera:
-- QR code per la condivisione delle schede
-- Grafici per i singoli esercizi
